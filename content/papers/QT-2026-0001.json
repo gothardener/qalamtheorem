@@ -1,0 +1,47 @@
+{
+  "id": "QT-2026-0001",
+  "t": "The Preservation Problem: A Cross-Disciplinary Critique of Islam’s Claim to a Perfectly Preserved Qur’an",
+  "type": "Research paper",
+  "pub": "2026-12-13",
+  "upd": "2026-12-13",
+  "cats": [
+    "History",
+    "Textual Criticism",
+    "Theology",
+    "Epistemology",
+    "Information Theory",
+    "Philosophy"
+  ],
+  "kw": [
+    "Qur’an",
+    "textual preservation",
+    "Uthmanic text",
+    "manuscript evidence",
+    "qirāʾāt",
+    "textual criticism"
+  ],
+  "src": [],
+  "abs": "This paper critically examines Islam’s claim that the Qur’an has been perfectly preserved. Drawing on Islamic historical accounts, manuscript evidence, textual criticism and interdisciplinary research, it distinguishes early textual standardisation from the stronger claim of exact preservation. While the evidence supports an early and remarkably stable Uthmanic text, it does not independently establish that every feature of the received Qur’an matches the original revelation or prove divine intervention. The paper challenges the gap between what historical evidence demonstrates and what Islamic apologetics often concludes.",
+  "ver": [
+    [
+      "v4.3",
+      "2026-12-13",
+      "Submitted manuscript"
+    ]
+  ],
+  "s": [
+    [
+      "Argument",
+      "<p>The paper argues that evidence for the Qur’an’s early standardisation and substantial textual continuity does not establish perfect preservation in every respect. It examines manuscript evidence, Islamic historical accounts, recitational variants and interdisciplinary research to distinguish what historical evidence demonstrates from what theological claims assert.</p>"
+    ],
+    [
+      "Strongest counterarguments",
+      "<p>Early manuscripts, widespread oral transmission, the Uthmanic standardisation and the concept of tawātur provide substantial support for the Qur’an’s early and reliable transmission. Differences in recitation and early manuscript variants do not necessarily demonstrate corruption, and the Ṣanʿāʾ palimpsest does not establish a lost alternative Qur’an. These arguments challenge exaggerated claims of textual instability, although they do not independently prove perfect preservation or divine intervention.</p>"
+    ]
+  ],
+  "fn": [],
+  "author": "Gotharden (also known as Allesnureier)",
+  "status": "current",
+  "respondsTo": [],
+  "demo": false
+}
