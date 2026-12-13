@@ -12,5 +12,5 @@ return <div className="paper"><aside className="toc">{p.s.map((s,i)=><a key={i} 
 {p.src.length>0&&<><h2 id="refs">References</h2><ol>{p.src.map((k,i)=><li id={'r'+(i+1)} key={k}><a href={S.sources[k].u}>{S.sources[k].t}</a> <span className="tag">{S.sources[k].k}</span> <Link href={'/source/'+k+'/'}>Papers using this</Link></li>)}</ol></>}
 {p.fn.length>0&&<ol>{p.fn.map((f,i)=><li id={'fn'+(i+1)} key={i}>{f} <a href={'#fr'+(i+1)}>Back</a></li>)}</ol>}
 {p.ver.length>0&&<><h2>Versions</h2><ul>{p.ver.map(([v,d,n])=><li key={v}>{v} ({d}): {n} {pdf(p.id,v)&&<a href={pdf(p.id,v)!}>PDF</a>}</li>)}</ul></>}
-{p.files?.length>0&&<><h2>Documents</h2><ul>{p.files.map(f=><li key={f.path}><a href={f.path}>{f.name}</a></li>)}</ul></>}
+{p.files&&p.files.length>0&&<><h2>Documents</h2><ul>{p.files.map(f=><li key={f.path}><a href={f.path}>{f.name}</a></li>)}</ul></>}
 {links.length>0&&<><h2>Responses</h2><List items={links}/></>}<h2>Related</h2><List items={papers.filter(o=>o.id!==p.id&&o.cats.some(c=>p.cats.includes(c)))}/></article></div>}
