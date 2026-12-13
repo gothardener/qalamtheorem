@@ -48,7 +48,7 @@ export async function POST(req:Request){
 
     const now=new Date(),date=now.toISOString().slice(0,10),year=now.getUTCFullYear();
     const existing=await ghOptional("/contents/content/papers?ref=main");
-    const numbers=(Array.isArray(existing)?existing:[]).map((f:any)=>String(f.name||"").match(new RegExp("^QT-"+year+"-(\\d+)\\.json$"))).filter(Boolean).map((m:any)=>Number(m[1]));
+    const numbers=(Array.isArray(existing)?existing:[]).map((f:any)=>String(f.name||"").match(new RegExp("^QT-"+year+"-(\\d+)\\.json$"))).filter((m:any)=>m!==null).map((m:any)=>Number(m[1]));
     const paperId="QT-"+year+"-"+String(Math.max(0,...numbers)+1).padStart(4,"0");
     const submissionId=Date.now()+"-"+crypto.randomUUID().slice(0,8),branch="submission/"+submissionId;
     const base=await gh("/git/ref/heads/main");
