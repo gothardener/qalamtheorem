@@ -1,81 +1,87 @@
 {
- "categories": {
-  "History": "Events, chronology and historical method.",
-  "Information Theory": "Transmission, noise, redundancy and error.",
-  "Philosophy": "Arguments, ethics and metaphysics.",
-  "Epistemology": "Grounds for knowledge and belief.",
-  "Theology": "Doctrines about God and revelation.",
-  "Linguistics": "Language, grammar and meaning.",
-  "Textual Criticism": "Manuscripts, variants and transmission.",
-  "Archaeology": "Material evidence.",
-  "Law": "Legal theory and institutions.",
-  "Islamic Jurisprudence": "Fiqh and legal reasoning.",
-  "Political Science": "Authority, legitimacy and the state.",
-  "Sociology": "Communities and social structure.",
-  "Psychology": "Belief, cognition and behaviour.",
-  "Biology": "Claims about life and the body.",
-  "Anthropology": "Ritual and culture.",
-  "Comparative Religion": "Islam alongside other traditions."
- },
- "sources": {
-  "q15": {
-   "t": "Qur’an 15:9",
-   "k": "Primary: Qur’an",
-   "u": "https://quran.com/15/9"
+  "categories": {
+    "History": "Events, chronology and historical method.",
+    "Information Theory": "Transmission, noise, redundancy and error.",
+    "Philosophy": "Arguments, ethics and metaphysics.",
+    "Epistemology": "Grounds for knowledge and belief.",
+    "Theology": "Doctrines about God and revelation.",
+    "Linguistics": "Language, grammar and meaning.",
+    "Textual Criticism": "Manuscripts, variants and transmission.",
+    "Archaeology": "Material evidence.",
+    "Law": "Legal theory and institutions.",
+    "Islamic Jurisprudence": "Fiqh and legal reasoning.",
+    "Political Science": "Authority, legitimacy and the state.",
+    "Sociology": "Communities and social structure.",
+    "Psychology": "Belief, cognition and behaviour.",
+    "Biology": "Claims about life and the body.",
+    "Anthropology": "Ritual and culture.",
+    "Comparative Religion": "Islam alongside other traditions."
   },
-  "b86": {
-   "t": "Sahih al-Bukhari 4986",
-   "k": "Primary: hadith collection",
-   "u": "https://sunnah.com/bukhari:4986"
+  "sources": {
+    "q15": {
+      "t": "Qur’an 15:9",
+      "k": "Primary: Qur’an",
+      "u": "https://quran.com/15/9"
+    },
+    "b86": {
+      "t": "Sahih al-Bukhari 4986",
+      "k": "Primary: hadith collection",
+      "u": "https://sunnah.com/bukhari:4986"
+    },
+    "b87": {
+      "t": "Sahih al-Bukhari 4987",
+      "k": "Primary: hadith collection",
+      "u": "https://sunnah.com/bukhari:4987"
+    },
+    "sg": {
+      "t": "B. Sadeghi and M. Goudarzi, “Ṣanʿāʾ 1 and the Origins of the Qurʾān”, Der Islam 87 (2012)",
+      "k": "Secondary scholarship",
+      "u": "https://doi.org/10.1515/islam-2011-0025"
+    }
   },
-  "b87": {
-   "t": "Sahih al-Bukhari 4987",
-   "k": "Primary: hadith collection",
-   "u": "https://sunnah.com/bukhari:4987"
-  },
-  "sg": {
-   "t": "B. Sadeghi and M. Goudarzi, “Ṣanʿāʾ 1 and the Origins of the Qurʾān”, Der Islam 87 (2012)",
-   "k": "Secondary scholarship",
-   "u": "https://doi.org/10.1515/islam-2011-0025"
+  "collections": [
+    {
+      "slug": "textual",
+      "title": "The Historical Development of Islamic Texts",
+      "papers": [
+        "QT-2026-0001"
+      ],
+      "intro": "Manuscripts, reports and the history of the texts."
+    },
+    {
+      "slug": "revelation",
+      "title": "Revelation and Epistemology",
+      "papers": [
+        "QT-2026-0001"
+      ],
+      "intro": "What would justify belief that a message is revealed and intact?"
+    },
+    {
+      "slug": "law",
+      "title": "Islamic Law and Moral Philosophy",
+      "papers": [],
+      "intro": "Legal reasoning and its moral grounds."
+    },
+    {
+      "slug": "authority",
+      "title": "Religious Authority and Political Legitimacy",
+      "papers": [],
+      "intro": "Who may speak for a text, and who must obey?"
+    },
+    {
+      "slug": "preservation",
+      "title": "Textual Preservation and Authenticity",
+      "papers": [
+        "QT-2026-0001"
+      ],
+      "intro": "Manuscripts and testimony."
+    }
+  ],
+  "authors": {
+    "editor": {
+      "name": "Editor",
+      "bio": "",
+      "links": []
+    }
   }
- },
- "collections": [
-  {
-   "slug": "textual",
-   "title": "The Historical Development of Islamic Texts",
-   "papers": [],
-   "intro": "Manuscripts, reports and the history of the texts."
-  },
-  {
-   "slug": "revelation",
-   "title": "Revelation and Epistemology",
-   "papers": [],
-   "intro": "What would justify belief that a message is revealed and intact?"
-  },
-  {
-   "slug": "law",
-   "title": "Islamic Law and Moral Philosophy",
-   "papers": [],
-   "intro": "Legal reasoning and its moral grounds."
-  },
-  {
-   "slug": "authority",
-   "title": "Religious Authority and Political Legitimacy",
-   "papers": [],
-   "intro": "Who may speak for a text, and who must obey?"
-  },
-  {
-   "slug": "preservation",
-   "title": "Textual Preservation and Authenticity",
-   "papers": [],
-   "intro": "Manuscripts and testimony."
-  }
- ],
- "authors": {
-  "editor": {
-   "name": "Editor",
-   "bio": "",
-   "links": []
-  }
- }
 }
