@@ -1,0 +1,3 @@
+import './globals.css'; import Link from 'next/link'; import Theme from './theme';
+export const metadata={title:{default:'Qalam Theorem',template:'%s | Qalam Theorem'},description:'An independent research repository for the critical examination of Islam.'};
+export default function Layout({children}:{children:React.ReactNode}){return <html lang="en" suppressHydrationWarning><body><div id="prog"/><header><nav className="w"><b><Link href="/">Qalam Theorem</Link></b><Link href="/papers/">Papers</Link><Link href="/categories/">Categories</Link><Link href="/collections/">Collections</Link><Link href="/about/">About</Link><Link href="/submit/">Submit</Link><Theme/></nav></header><main className="w">{children}</main></body></html>}

@@ -1,0 +1,2 @@
+import Link from 'next/link'; import type {Paper} from '../lib/data';
+export default function List({items}:{items:Paper[]}){return items.length?<>{items.map(p=><article className="row" key={p.id}><div className="meta"><span className="id">{p.id}</span>{p.demo&&' (demo)'}, {p.type}, updated {p.upd}{p.status!=='current'&&`, ${p.status}`}</div><h3><Link href={`/papers/${p.id}/`}>{p.t}</Link></h3><p>{p.abs}</p>{p.cats.map(c=><span className="tag" key={c}>{c}</span>)}</article>)}</>:<p className="demo">No publications found.</p>}

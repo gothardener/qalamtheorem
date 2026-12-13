@@ -1,0 +1,1 @@
+{"name":"qalam-theorem","private":true,"scripts":{"dev":"next dev","build":"next build","new":"node scripts/new-paper.mjs"},"dependencies":{"next":"^15.5.29","react":"^19.3.1","react-dom":"^19.3.1"},"devDependencies":{"@types/node":"^26.6.12","@types/react":"^19.3.3","typescript":"^5.9.3"}}
